@@ -1,0 +1,98 @@
+[
+  {
+    "id": "globe-light-to-globe-dark",
+    "relation": "similarTo",
+    "from": { "viewer": "globe/light" },
+    "to": { "viewer": "globe/dark" }
+  },
+  {
+    "id": "globe-light-to-flat-map",
+    "relation": "similarTo",
+    "from": { "viewer": "globe/light" },
+    "to": { "viewer": "flat/map" }
+  },
+  {
+    "id": "globe-dark-to-globe-light",
+    "relation": "similarTo",
+    "from": { "viewer": "globe/dark" },
+    "to": { "viewer": "globe/light" }
+  },
+  {
+    "id": "globe-dark-to-flat-map",
+    "relation": "similarTo",
+    "from": { "viewer": "globe/dark" },
+    "to": { "viewer": "flat/map" }
+  },
+  {
+    "id": "flat-map-to-globe-light",
+    "relation": "similarTo",
+    "from": { "viewer": "flat/map" },
+    "to": { "viewer": "globe/light" }
+  },
+  {
+    "id": "flat-map-to-globe-dark",
+    "relation": "similarTo",
+    "from": { "viewer": "flat/map" },
+    "to": { "viewer": "globe/dark" }
+  },
+  {
+    "id": "globe-light-to-papers",
+    "relation": "zoomIn",
+    "from": { "dbs": ["sites"], "viewer": "globe/light" },
+    "to": { "dbs": ["publications"], "viewer": "gallery/gallery" }
+  },
+  {
+    "id": "globe-dark-to-papers",
+    "relation": "zoomIn",
+    "from": { "dbs": ["sites"], "viewer": "globe/dark" },
+    "to": { "dbs": ["publications"], "viewer": "gallery/gallery" }
+  },
+  {
+    "id": "flat-map-to-papers",
+    "relation": "zoomIn",
+    "from": { "dbs": ["sites"], "viewer": "flat/map" },
+    "to": { "dbs": ["publications"], "viewer": "gallery/gallery" }
+  },
+  {
+    "id": "papers-to-globe-light",
+    "relation": "zoomOut",
+    "from": { "dbs": ["publications"], "viewer": "gallery/gallery" },
+    "to": { "dbs": ["sites"], "viewer": "globe/light" }
+  },
+  {
+    "id": "papers-to-globe-dark",
+    "relation": "zoomOut",
+    "from": { "dbs": ["publications"], "viewer": "gallery/gallery" },
+    "to": { "dbs": ["sites"], "viewer": "globe/dark" }
+  },
+  {
+    "id": "papers-to-flat-map",
+    "relation": "zoomOut",
+    "from": { "dbs": ["publications"], "viewer": "gallery/gallery" },
+    "to": { "dbs": ["sites"], "viewer": "flat/map" }
+  },
+  {
+    "id": "papers-to-paper",
+    "relation": "zoomIn",
+    "from": { "dbs": ["publications"], "viewer": "gallery/gallery", "record": "*" },
+    "to": { "dbs": ["publications"], "viewer": "reader/reader", "record": "*" }
+  },
+  {
+    "id": "paper-to-papers",
+    "relation": "zoomOut",
+    "from": { "dbs": ["publications"], "viewer": "reader/reader", "record": "*" },
+    "to": { "dbs": ["publications"], "viewer": "gallery/gallery", "record": "*" }
+  },
+  {
+    "id": "next-paper",
+    "relation": "next",
+    "from": { "dbs": ["publications"], "viewer": "reader/reader", "record": "*" },
+    "to": { "dbs": ["publications"], "viewer": "reader/reader", "record": "+1" }
+  },
+  {
+    "id": "previous-paper",
+    "relation": "previous",
+    "from": { "dbs": ["publications"], "viewer": "reader/reader", "record": "*" },
+    "to": { "dbs": ["publications"], "viewer": "reader/reader", "record": "-1" }
+  }
+]

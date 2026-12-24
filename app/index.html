@@ -10,67 +10,28 @@
 </head>
 <body>
   <main>
-    <section id="map-view" class="view" aria-label="Map" tabindex="-1">
-      <div class="map">
-        <div id="globe" class="viewer"></div>
-        <p id="map-status" class="status" role="status">Loading…</p>
+    <div class="map">
+      <div id="stage"></div>
+      <p id="status" role="status">Loading…</p>
+    </div>
+    <aside class="panel" aria-label="Browse">
+      <header>
+        <a class="repo-link" href="https://github.com/swormald/aspectarus-app-longevity-map" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
+          <img src="icon.svg" width="22" height="22" alt="">
+        </a>
+        <h1>Longevity Map</h1>
+        <button id="switch" type="button"></button>
+      </header>
+      <input id="search" type="search">
+      <div class="entries-frame"><ul id="entries"></ul></div>
+      <div class="card">
+        <div class="heading">
+          <h2 id="name" aria-live="polite"></h2>
+          <button class="panel-toggle" type="button" aria-controls="entries details" aria-expanded="false" aria-label="Show details"></button>
+        </div>
+        <div id="details"></div>
       </div>
-      <aside class="site-panel" aria-label="Longevity sites">
-        <header class="bar">
-          <a class="repo-link" href="https://github.com/swormald/aspectarus-app-longevity-map" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository">
-            <img src="icon.svg" width="22" height="22" alt="">
-          </a>
-          <h1>Longevity Map</h1>
-          <button id="show-publications" type="button">Publications</button>
-        </header>
-        <input id="site-search" type="search" placeholder="Find a site" aria-label="Find a site">
-        <div class="site-entries-frame">
-          <ul id="site-entries" aria-label="Sites"></ul>
-        </div>
-        <div class="site-card" hidden>
-          <div class="site-heading">
-            <h2 id="site-name" aria-live="polite"></h2>
-            <button class="panel-toggle" type="button" aria-controls="site-entries site-details" aria-expanded="false" aria-label="Show details"></button>
-          </div>
-          <div id="site-details">
-            <p id="site-location"></p>
-            <dl>
-              <div><dt>Address</dt><dd id="site-address"></dd></div>
-              <div><dt>Institution</dt><dd id="site-institution"></dd></div>
-              <div><dt>Focus</dt><dd id="site-focus"></dd></div>
-              <div><dt>Site type</dt><dd id="site-type"></dd></div>
-            </dl>
-            <a id="site-website" target="_blank" rel="noopener noreferrer">
-              <span class="website-label">Official website</span>
-              <span id="site-website-domain"></span>
-              <span aria-hidden="true">↗</span>
-            </a>
-            <section id="site-references" aria-label="References">
-              <strong>References</strong>
-              <div></div>
-            </section>
-          </div>
-        </div>
-      </aside>
-    </section>
-
-    <section id="publications-view" class="view page" aria-label="Publications" tabindex="-1" inert>
-      <header class="bar">
-        <button id="show-map" type="button">← Map</button>
-        <h1>Publications</h1>
-        <input id="publication-search" type="search" placeholder="Title, author, DOI, or PMID" aria-label="Search publications">
-        <p id="publications-status" role="status"></p>
-      </header>
-      <div id="gallery" class="viewer"></div>
-    </section>
-
-    <section id="paper-view" class="view page" aria-label="Paper" tabindex="-1" inert>
-      <header class="bar">
-        <button id="back-to-publications" type="button">← Back to publications</button>
-        <p id="paper-status" role="status"></p>
-      </header>
-      <div id="reader" class="viewer"></div>
-    </section>
+    </aside>
   </main>
   <script type="module" src="app.js"></script>
 </body>

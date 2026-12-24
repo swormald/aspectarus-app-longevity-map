@@ -7,11 +7,17 @@
   "app": {
     "home": "app/index.html"
   },
+  "references": "references.json",
   "uses": {
     "globe": {
       "id": "294beb42-c52f-5e26-97d9-7ae4700a1ccb",
-      "revision": "1987c831ea7274d8f73e7f1461c9f3fee37cf5db",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/1987c831ea7274d8f73e7f1461c9f3fee37cf5db/manifest.json"
+      "revision": "d8e27c261f470bba50f3cd1eaca0d9874419ed4d",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/d8e27c261f470bba50f3cd1eaca0d9874419ed4d/manifest.json"
+    },
+    "flat": {
+      "id": "be8f9885-74ca-4f1c-aa4c-c5c48532822b",
+      "revision": "705760b79678493951422c7bf9f4371fd6e3ce18",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-2d-map/705760b79678493951422c7bf9f4371fd6e3ce18/manifest.json"
     },
     "sites": {
       "id": "4c313a31-28ab-5f57-bdfc-415df9143310",
@@ -20,13 +26,13 @@
     },
     "gallery": {
       "id": "8d0786e4-7850-48a2-ba80-1050298f9444",
-      "revision": "242120f540df83fd0544fae5da084a580c1efc15",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf-gallery/242120f540df83fd0544fae5da084a580c1efc15/manifest.json"
+      "revision": "888f9e900e2e43299ca2bc4adea08a0a03ed6a09",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf-gallery/888f9e900e2e43299ca2bc4adea08a0a03ed6a09/manifest.json"
     },
     "reader": {
       "id": "bb4745cb-302f-5127-82ed-64536db6eb02",
-      "revision": "1d1565d2b5d8444ca0a9d6e7182b7d81d85d2615",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf/1d1565d2b5d8444ca0a9d6e7182b7d81d85d2615/manifest.json"
+      "revision": "dd87413ec35c25074fa1ba1637dd41397552cbb2",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf/dd87413ec35c25074fa1ba1637dd41397552cbb2/manifest.json"
     },
     "publications": {
       "id": "bfd1b908-e4ea-5126-a7ee-c2d2934b03d1",

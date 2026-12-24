@@ -6,16 +6,12 @@ repos, which `manifest.json` pins under `uses`, and adds the logic that links th
 
 ## How it works
 
-There is one state object:
-
-    { view: 'map' | 'publications' | 'paper', site, paper, search }
-
-- `app/app.js` opens the pinned repos and passes every state change to the views.
-- `app/url-state.js` keeps the state and the page URL in step: `?site=<id>`, `?view=publications&q=<search>`,
-  `?paper=<id>&q=<search>`.
-- `app/map.js` shows the site panel and the globe. `app/publications.js` shows the search and the paper reader.
-
-A click in a panel or a viewer only changes the state. The views then update from it.
+- `references.json` links the places: swap between the light globe, the dark globe and the flat map, zoom in from the
+  sites to the papers and on to one paper, and step to the next or previous paper.
+- Aspectarus's stage shows the place and follows those links. The app has no code for that.
+- `app/panel.js` is the list, search and details beside the stage. `app/app.js` connects the two.
+- `app/url.js` keeps the page URL in step: `?site=<id>`, `?viewer=<name>`, `?view=publications`, `?paper=<id>` and
+  `?q=<search>`.
 
 ## Run it locally
 
@@ -34,8 +30,9 @@ its `manifest` URL.
 
 The app stores no data. Sources and licences are listed in the repos it uses:
 [research sites](https://github.com/swormald/aspectarus-db-longevity-research-sites),
-[publications](https://github.com/swormald/aspectarus-db-longevity-publications) and
-[globe](https://github.com/swormald/aspectarus-viewer-3d-globe).
+[publications](https://github.com/swormald/aspectarus-db-longevity-publications),
+[globe](https://github.com/swormald/aspectarus-viewer-3d-globe) and
+[flat map](https://github.com/swormald/aspectarus-viewer-2d-map).
 
 ## License
 

@@ -1,6 +1,6 @@
 # Longevity World Project
 
-[Aspectarus repo structure](https://github.com/swormald/aspectarus/blob/main/docs/repo-types.md#project)
+[Aspectarus repo structure](https://github.com/swormald/aspectarus#projects)
 
 Connects the institution directory, Earth geometry, and globe viewer.
 

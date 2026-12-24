@@ -19,8 +19,8 @@
     "institutions": {
       "id": "4c313a31-28ab-5f57-bdfc-415df9143310",
       "repoType": "db-shard",
-      "revision": "cf48c9e9a9dec9abac7dfb722c2bc06499037475",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-longevity-research-sites/cf48c9e9a9dec9abac7dfb722c2bc06499037475/manifest.json"
+      "revision": "9017a7884adc5c19ecab68d6c5526eff79902849",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-longevity-research-sites/9017a7884adc5c19ecab68d6c5526eff79902849/manifest.json"
     }
   },
   "initialCamera": {

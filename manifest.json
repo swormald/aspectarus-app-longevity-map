@@ -1,4 +1,5 @@
 {
+  "$schema": "https://swormald.github.io/aspectarus/schema/v1/manifest.schema.json",
   "schemaVersion": 1,
   "id": "c261557c-23ba-5bc2-b53b-5e0701b76806",
   "repoType": "project",

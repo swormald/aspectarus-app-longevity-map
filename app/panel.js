@@ -31,7 +31,7 @@ const kinds = {
   sites: {
     find: 'Find a site',
     choose: 'Choose a site',
-    other: 'Publications',
+    other: 'Papers',
     sort: (a, b) => a.location.localeCompare(b.location) || a.name.localeCompare(b.name),
     title: site => site.name,
     note: site => site.location,

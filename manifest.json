@@ -11,13 +11,13 @@
   "uses": {
     "globe": {
       "id": "294beb42-c52f-5e26-97d9-7ae4700a1ccb",
-      "revision": "d8e27c261f470bba50f3cd1eaca0d9874419ed4d",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/d8e27c261f470bba50f3cd1eaca0d9874419ed4d/manifest.json"
+      "revision": "28dcfb171e818bb51316e72ca2aba1b54c1345dd",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/28dcfb171e818bb51316e72ca2aba1b54c1345dd/manifest.json"
     },
     "flat": {
       "id": "be8f9885-74ca-4f1c-aa4c-c5c48532822b",
-      "revision": "f7d45ea724486a7f82fe89af3691e899325b598b",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-2d-map/f7d45ea724486a7f82fe89af3691e899325b598b/manifest.json"
+      "revision": "c70dcdbfc298b4139af41e2e55c49bc0a25704cf",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-2d-map/c70dcdbfc298b4139af41e2e55c49bc0a25704cf/manifest.json"
     },
     "sites": {
       "id": "4c313a31-28ab-5f57-bdfc-415df9143310",
@@ -26,13 +26,13 @@
     },
     "gallery": {
       "id": "8d0786e4-7850-48a2-ba80-1050298f9444",
-      "revision": "888f9e900e2e43299ca2bc4adea08a0a03ed6a09",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf-gallery/888f9e900e2e43299ca2bc4adea08a0a03ed6a09/manifest.json"
+      "revision": "8623f92b87ec8cf5067a24abc43ae4303852782d",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf-gallery/8623f92b87ec8cf5067a24abc43ae4303852782d/manifest.json"
     },
     "reader": {
       "id": "bb4745cb-302f-5127-82ed-64536db6eb02",
-      "revision": "dd87413ec35c25074fa1ba1637dd41397552cbb2",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf/dd87413ec35c25074fa1ba1637dd41397552cbb2/manifest.json"
+      "revision": "943503d181713492a12e4a944f9f9634ac5e9354",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf/943503d181713492a12e4a944f9f9634ac5e9354/manifest.json"
     },
     "publications": {
       "id": "bfd1b908-e4ea-5126-a7ee-c2d2934b03d1",

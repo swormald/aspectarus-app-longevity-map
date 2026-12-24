@@ -11,13 +11,13 @@
   "uses": {
     "globe": {
       "id": "294beb42-c52f-5e26-97d9-7ae4700a1ccb",
-      "revision": "28dcfb171e818bb51316e72ca2aba1b54c1345dd",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/28dcfb171e818bb51316e72ca2aba1b54c1345dd/manifest.json"
+      "revision": "bdad4418c6eeb0c75b3c8b247eebf3dc8525436b",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/bdad4418c6eeb0c75b3c8b247eebf3dc8525436b/manifest.json"
     },
     "flat": {
       "id": "be8f9885-74ca-4f1c-aa4c-c5c48532822b",
-      "revision": "576ba340c9f9b6147c83ba260107013e577fc9d3",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-2d-map/576ba340c9f9b6147c83ba260107013e577fc9d3/manifest.json"
+      "revision": "d95726f6596f7a0228f32e3b03b5168ce772932e",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-2d-map/d95726f6596f7a0228f32e3b03b5168ce772932e/manifest.json"
     },
     "sites": {
       "id": "4c313a31-28ab-5f57-bdfc-415df9143310",

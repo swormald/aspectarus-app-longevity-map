@@ -34,7 +34,7 @@ its `manifest` URL.
 
 The app stores no data. Sources and licences are listed in the repos it uses:
 [research sites](https://github.com/swormald/aspectarus-db-longevity-research-sites),
-[publications](https://github.com/swormald/aspectarus-db-publications) and
+[publications](https://github.com/swormald/aspectarus-db-longevity-publications) and
 [Earth](https://github.com/swormald/aspectarus-db-earth).
 
 ## License

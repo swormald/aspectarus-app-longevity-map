@@ -1,4 +1,4 @@
-name: Publish Aspectarus site
+name: Publish
 on:
   push:
     branches: [main]
@@ -7,40 +7,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
-concurrency:
-  group: github-pages
-  cancel-in-progress: false
+concurrency: github-pages
 jobs:
-  deploy:
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.pages.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: '24'
-      - uses: swormald/aspectarus/validate@v1
-      - run: |
-          if test -f package-lock.json; then
-            npm ci
-            npm run build
-            mv dist _site
-          else
-            mkdir -p _site
-            cp -R site/. _site/
-            cp manifest.json _site/
-            for folder in project data assets schemas; do
-              if test -d "$folder"; then cp -R "$folder" _site/; fi
-            done
-            if test -f datapackage.json; then cp datapackage.json _site/; fi
-            cp _site/project/project.json _site/project.json
-          fi
-          node -e 'const m = require("./_site/manifest.json"); if (m.schemaVersion !== 1 || !m.id || !m.repoType || !m.entrypoints) process.exit(1)'
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: _site
-      - uses: actions/deploy-pages@v5
-        id: pages
+  publish:
+    uses: swormald/aspectarus/.github/workflows/publish.yml@v1

@@ -5,14 +5,14 @@
   "viewer": {
     "id": "294beb42-c52f-5e26-97d9-7ae4700a1ccb",
     "repoType": "viewer-3d",
-    "revision": "16727e0920918752e2783a6d7e64a0aa5f231828",
-    "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/16727e0920918752e2783a6d7e64a0aa5f231828/manifest.json"
+    "revision": "fbfd2e23ff1cd246a3c7df28ac331effda7add7e",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/fbfd2e23ff1cd246a3c7df28ac331effda7add7e/manifest.json"
   },
   "model": {
     "id": "d7cdcf7e-cd8a-5acc-a3a0-f623e392b54a",
     "repoType": "object-3d",
-    "revision": "34edc0b80eae1e26251745836d353edc61c72f21",
-    "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-3d-earth/34edc0b80eae1e26251745836d353edc61c72f21/manifest.json",
+    "revision": "89897b14b0d9d5b3fbbff34ec6f61bf749954e13",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-3d-earth/89897b14b0d9d5b3fbbff34ec6f61bf749954e13/manifest.json",
     "name": "Earth"
   },
   "shards": {
@@ -32,8 +32,8 @@
     {
       "id": "6a82c7ff-fb30-52a5-989e-2da58b2a9782",
       "repoType": "project",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-project-body-demo/ea1bd40a47faa30d9a074517500c17275d31b756/manifest.json",
-      "revision": "ea1bd40a47faa30d9a074517500c17275d31b756",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-project-demo/0df35744e8b58a2d8566467d8adc33a927927209/body/manifest.json",
+      "revision": "0df35744e8b58a2d8566467d8adc33a927927209",
       "name": "Body Project (navigation demo)",
       "from": {
         "shard": "institutions",

@@ -14,7 +14,6 @@ async function start() {
 
   const panel = createPanel({
     onSelect: record => stage?.go({ record }),
-    onSwitch: () => stage?.go(kind === 'sites' ? papers : map),
     onSearch(text, test) {
       search = text;
       stage?.filter(test);

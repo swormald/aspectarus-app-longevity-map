@@ -41,22 +41,11 @@ input[type='search'] {
   background: var(--paper);
   color: var(--ink);
 }
-.panel header { display: flex; align-items: center; gap: .5rem; padding-inline: .5rem; }
-h1, #name, #switch { letter-spacing: .04em; text-transform: uppercase; }
-h1 { margin-right: auto; font-size: .9rem; font-weight: 600; line-height: 1.15; }
-#switch { flex-shrink: 0; padding: .35rem .65rem; border: 1px solid currentColor; background: transparent; }
-#switch:hover { background: var(--ink); color: var(--paper); }
+.panel header { display: flex; align-items: center; gap: .5rem; padding-inline: .25rem; }
+h1, #name { letter-spacing: .04em; text-transform: uppercase; }
+h1 { font-size: .9rem; font-weight: 600; line-height: 1.15; }
 
-.repo-link {
-  display: grid;
-  flex-shrink: 0;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  border: 1px solid transparent;
-  border-radius: .4rem;
-}
-.repo-link:hover { border-color: var(--ink); }
+.repo-link { display: grid; flex-shrink: 0; }
 
 #search { flex-shrink: 0; margin-inline: .25rem; }
 

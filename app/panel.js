@@ -31,7 +31,6 @@ const kinds = {
   sites: {
     find: 'Find a site',
     choose: 'Choose a site',
-    other: 'Papers',
     sort: (a, b) => a.location.localeCompare(b.location) || a.name.localeCompare(b.name),
     title: site => site.name,
     note: site => site.location,
@@ -52,7 +51,6 @@ const kinds = {
   publications: {
     find: 'Title, author, DOI, or PMID',
     choose: 'Choose a paper',
-    other: 'Map',
     // Papers that can be read here come first.
     sort: (a, b) => Boolean(b.pdf_asset) - Boolean(a.pdf_asset),
     title: paper => paper.title,
@@ -74,7 +72,7 @@ function setExpanded(expanded) {
   toggle.setAttribute('aria-label', expanded ? 'Hide details' : 'Show details');
 }
 
-export function createPanel({ onSelect, onSwitch, onSearch }) {
+export function createPanel({ onSelect, onSearch }) {
   let kind;
   let byId = new Map();
   let texts = new Map();
@@ -92,7 +90,6 @@ export function createPanel({ onSelect, onSwitch, onSearch }) {
   }
 
   toggle.addEventListener('click', () => setExpanded(!panel.hasAttribute('data-expanded')));
-  find('#switch').addEventListener('click', onSwitch);
   input.addEventListener('input', () => {
     clearTimeout(typing);
     typing = setTimeout(search, 150);
@@ -105,7 +102,6 @@ export function createPanel({ onSelect, onSwitch, onSearch }) {
       kind = kinds[name];
       byId = new Map(records.map(record => [record.id, record]));
       texts = new Map(records.map(record => [record.id, kind.text(record).toLowerCase()]));
-      find('#switch').textContent = kind.other;
       input.placeholder = kind.find;
       input.setAttribute('aria-label', kind.find);
       input.value = text;

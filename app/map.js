@@ -109,7 +109,7 @@ export function createMap(uses, state) {
   find('#show-publications').addEventListener('click', () => state.set({ view: 'publications' }));
 
   async function load() {
-    const [sites, earth] = await Promise.all([loadDb(uses.sites), loadDb(uses.earth)]);
+    const sites = await loadDb(uses.sites);
     const records = sites.flatMap(entry => entry.records);
     sitesById = new Map(records.map(site => [site.id, site]));
     fillList(records, id => {
@@ -122,7 +122,7 @@ export function createMap(uses, state) {
     const linked = sitesById.has(site);
     showSite(site);
     if (linked) setExpanded(true);
-    await showGlobe({ data: [...sites, ...earth], selected: shown });
+    await showGlobe({ data: sites, selected: shown });
     status.hidden = true;
     // Without a site in the URL, the globe stays on its own view of the world.
     if (linked) moveGlobe(shown);

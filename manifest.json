@@ -10,33 +10,33 @@
   "uses": {
     "globe": {
       "id": "294beb42-c52f-5e26-97d9-7ae4700a1ccb",
-      "revision": "0000000000000000000000000000000000000000",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/0000000000000000000000000000000000000000/manifest.json"
+      "revision": "ba90e7d2327c0e05b3637b18fc8d59813472e1a8",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-3d-globe/ba90e7d2327c0e05b3637b18fc8d59813472e1a8/manifest.json"
     },
     "earth": {
       "id": "d7cdcf7e-cd8a-5acc-a3a0-f623e392b54a",
-      "revision": "0000000000000000000000000000000000000000",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-earth/0000000000000000000000000000000000000000/manifest.json"
+      "revision": "e9f79443ad23716dabb0d9eabde1fd8540af2c60",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-earth/e9f79443ad23716dabb0d9eabde1fd8540af2c60/manifest.json"
     },
     "sites": {
       "id": "4c313a31-28ab-5f57-bdfc-415df9143310",
-      "revision": "0000000000000000000000000000000000000000",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-longevity-research-sites/0000000000000000000000000000000000000000/manifest.json"
+      "revision": "fd33c601d3bff4291ca54ab7fcae15ce58ea1c65",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-longevity-research-sites/fd33c601d3bff4291ca54ab7fcae15ce58ea1c65/manifest.json"
     },
     "gallery": {
       "id": "8d0786e4-7850-48a2-ba80-1050298f9444",
-      "revision": "0000000000000000000000000000000000000000",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf-gallery/0000000000000000000000000000000000000000/manifest.json"
+      "revision": "91faed0aeb0615ee79942db0e76b54bd925044eb",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf-gallery/91faed0aeb0615ee79942db0e76b54bd925044eb/manifest.json"
     },
     "reader": {
       "id": "bb4745cb-302f-5127-82ed-64536db6eb02",
-      "revision": "0000000000000000000000000000000000000000",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf/0000000000000000000000000000000000000000/manifest.json"
+      "revision": "15e634c36b5307e1811ddc056b6ec5f53862fc5c",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf/15e634c36b5307e1811ddc056b6ec5f53862fc5c/manifest.json"
     },
     "publications": {
       "id": "bfd1b908-e4ea-5126-a7ee-c2d2934b03d1",
-      "revision": "0000000000000000000000000000000000000000",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-publications/0000000000000000000000000000000000000000/manifest.json"
+      "revision": "94c4d5193fa3e1483daedd4916817f088063a15c",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-publications/94c4d5193fa3e1483daedd4916817f088063a15c/manifest.json"
     }
   }
 }

@@ -2,14 +2,14 @@
 
 A map of longevity clinics, companies, and aging research centers, with a searchable library of publications.
 It is an [Aspectarus](https://github.com/swormald/aspectarus) app: it combines viewers and databases from other
-repos, which `manifest.json` pins under `uses`, and adds the logic that links them.
+repos, which `manifest.json` pins under `uses`, and links them.
 
 ## How it works
 
 - `references.json` links the places: swap between the light globe, the dark globe and the flat map, and between three
   walls of papers, zoom in from the sites to the papers and on to one paper, and step to the next or previous paper.
-- Aspectarus's stage shows the place and follows those links. The app has no code for that.
-- `app/panel.js` is the list, search and details beside the stage. `app/app.js` connects the two.
+- Aspectarus shows the viewers, the sidebar and the callouts. The app has no code for them.
+- `app/app.js` opens the first place, and `app/index.html` has the logo at the top of the sidebar.
 - `app/url.js` keeps the page URL in step: `?site=<id>`, `?viewer=<name>`, `?view=publications`, `?paper=<id>` and
   `?q=<search>`.
 

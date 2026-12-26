@@ -21,8 +21,8 @@
     },
     "sites": {
       "id": "4c313a31-28ab-5f57-bdfc-415df9143310",
-      "revision": "fd33c601d3bff4291ca54ab7fcae15ce58ea1c65",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-longevity-research-sites/fd33c601d3bff4291ca54ab7fcae15ce58ea1c65/manifest.json"
+      "revision": "2b32f02405df8051205f26bf28081937da8b805e",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-longevity-research-sites/2b32f02405df8051205f26bf28081937da8b805e/manifest.json"
     },
     "gallery": {
       "id": "8d0786e4-7850-48a2-ba80-1050298f9444",
@@ -31,13 +31,13 @@
     },
     "reader": {
       "id": "bb4745cb-302f-5127-82ed-64536db6eb02",
-      "revision": "5e3c5cf752903c7fffcbe4ac47725c61b5c38478",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf/5e3c5cf752903c7fffcbe4ac47725c61b5c38478/manifest.json"
+      "revision": "98b4a716d85d59b44e2c3d6d9a1506052ffc5930",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf/98b4a716d85d59b44e2c3d6d9a1506052ffc5930/manifest.json"
     },
     "publications": {
       "id": "bfd1b908-e4ea-5126-a7ee-c2d2934b03d1",
-      "revision": "f5284f028c2dcd0705ba43883246503df94c9cea",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-longevity-publications/f5284f028c2dcd0705ba43883246503df94c9cea/manifest.json"
+      "revision": "1d500c29281c79fa50a29b3627f912e45e53c017",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-db-longevity-publications/1d500c29281c79fa50a29b3627f912e45e53c017/manifest.json"
     }
   }
 }

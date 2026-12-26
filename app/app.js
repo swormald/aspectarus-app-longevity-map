@@ -4,7 +4,7 @@ import { createPanel } from './panel.js';
 import { readUrl, writeUrl } from './url.js';
 
 const map = { dbs: ['sites'], viewer: 'globe/light', record: undefined };
-const papers = { dbs: ['publications'], viewer: 'gallery/gallery', record: undefined };
+const papers = { dbs: ['publications'], viewer: 'gallery/wall', record: undefined };
 
 async function start() {
   const repo = await openManifest(new URL('../manifest.json', document.baseURI));

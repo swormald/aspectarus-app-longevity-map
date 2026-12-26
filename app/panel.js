@@ -119,7 +119,7 @@ export function createPanel({ onSelect, onSearch }) {
       const record = byId.get(id);
       find('#name').textContent = record ? kind.title(record) : kind.choose;
       find('#details').replaceChildren(...record ? kind.details(record).filter(Boolean) : []);
-      if (record) setExpanded(true);
+      if (record && kind === kinds.sites) setExpanded(true);
       for (const { firstChild: button } of list.children) {
         const selected = button.dataset.id === id;
         button.setAttribute('aria-pressed', String(selected));

@@ -6,8 +6,8 @@ repos, which `manifest.json` pins under `uses`, and adds the logic that links th
 
 ## How it works
 
-- `references.json` links the places: swap between the light globe, the dark globe and the flat map, zoom in from the
-  sites to the papers and on to one paper, and step to the next or previous paper.
+- `references.json` links the places: swap between the light globe, the dark globe and the flat map, and between three
+  walls of papers, zoom in from the sites to the papers and on to one paper, and step to the next or previous paper.
 - Aspectarus's stage shows the place and follows those links. The app has no code for that.
 - `app/panel.js` is the list, search and details beside the stage. `app/app.js` connects the two.
 - `app/url.js` keeps the page URL in step: `?site=<id>`, `?viewer=<name>`, `?view=publications`, `?paper=<id>` and

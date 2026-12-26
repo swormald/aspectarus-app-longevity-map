@@ -26,8 +26,8 @@
     },
     "gallery": {
       "id": "8d0786e4-7850-48a2-ba80-1050298f9444",
-      "revision": "7238a2b36bf161ab74657d2aa7ba760db909e188",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf-gallery/7238a2b36bf161ab74657d2aa7ba760db909e188/manifest.json"
+      "revision": "3867c3086251297de1b1e1613d9ca9eeb25d76f6",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectarus-viewer-pdf-gallery/3867c3086251297de1b1e1613d9ca9eeb25d76f6/manifest.json"
     },
     "reader": {
       "id": "bb4745cb-302f-5127-82ed-64536db6eb02",
